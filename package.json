@@ -13,17 +13,17 @@
     "devDependencies": {
         "@cloudflare/workers-types": "3.19.0",
         "@types/service-worker-mock": "2.0.1",
-        "@typescript-eslint/eslint-plugin": "5.49.0",
-        "@typescript-eslint/parser": "5.49.0",
+        "@typescript-eslint/eslint-plugin": "8.79.0",
+        "@typescript-eslint/parser": "8.79.0",
         "eslint": "8.33.0",
         "eslint-config-prettier": "8.6.0",
         "eslint-config-typescript": "3.0.0",
         "prettier": "2.8.3",
-        "prettier-eslint": "15.0.1",
+        "prettier-eslint": "17.1.5",
         "service-worker-mock": "2.0.5",
-        "ts-loader": "9.4.2",
+        "ts-loader": "9.6.2",
         "typescript": "4.9.4",
-        "webpack": "5.75.0",
+        "webpack": "5.114.5",
         "webpack-cli": "4.10.0"
     },
     "eslintConfig": {
